@@ -100,8 +100,8 @@ analytics:
 
 # Site Author
 author:
-  name             : "Blog | 0x-ow-03"
-  avatar           : "/assets/images/avatar.png"
+  name             : "0x-ow-03"
+  avatar           : "/assets/images/logo.webp"
   bio              : "Pentester (Penetration Tester) | Software Development Engineer | CEH | "
   location         : "Mexico"
   email            : "w__0x-ow-03@hotmail.com"
@@ -115,7 +115,6 @@ author:
   github           : "0x-ow-03"
   gitlab           :
   google_plus      :
-  keybase          : "0x-ow-03"
   lastfm           :
   linkedin         : https://www.linkedin.com/in/jorge-luis)
   pinterest        :
@@ -126,7 +125,7 @@ author:
   vine             :
   weibo            :
   xing             :
-  youtube          : "https://youtube.com/0x-ow-03"
+  youtube          : "https://youtube.com/@0x-ow-03"
 
 
 # Reading Files
