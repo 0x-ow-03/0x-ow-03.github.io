@@ -13,7 +13,6 @@
 # theme                  : "minimal-mistakes-jekyll"
 remote_theme             : "mmistakes/minimal-mistakes@4.15.1"
 minimal_mistakes_skin    : "haxor" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
-<link rel="icon" href="{{ '/assets/images/LOGO.jpeg' | relative_url }}">
 
 
 # Site Settings
@@ -25,6 +24,7 @@ url                      : "https://0x-ow-03.io" # the base hostname & protocol 
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "0x-ow-03/0x-ow-03.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 logo                     : "/assets/images/LOGO.jpeg"
+icon                     : "/assets/images/LOGO.jpeg"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 breadcrumbs              : true # true, false (default)
 words_per_minute         : 200
